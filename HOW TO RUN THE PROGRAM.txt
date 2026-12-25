@@ -1,0 +1,15 @@
+1. Open Terminal in VS Code:
+2. And then type
+On windows:
+
+gcc main.c file_io.c roles.c utils.c -o hms.exe
+(enter)
+.\hms.exe
+(enter)
+
+On Mac:
+
+gcc main.c file_io.c roles.c utils.c -o hms
+(enter)
+./hms
+(enter)

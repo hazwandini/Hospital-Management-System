@@ -1,0 +1,5 @@
+id|doctor_id|patient_id|appointment_id|date|diagnosis|treatment
+1|1|1|1|2026-06-10|Mild hypertension detected|Prescribed low-dose antihypertensives and advised lifestyle changes
+2|2|2|2|2026-06-10|Tension headache due to stress|Prescribed pain relief medication and recommended stress management
+3|1|5|5|2026-06-10|Irregular heartbeat observed|Referred for ECG and prescribed beta blockers
+4|1|1|9|2026-06-05|pneumonoultramicroscopicsilicovolcanoconiosis|no cure

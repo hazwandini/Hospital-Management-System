@@ -1,0 +1,7 @@
+id|patient_id|date|subject|description|status
+1|1|2026-06-01|Long Waiting Time|Waited over 2 hours before being attended to|Closed
+2|2|2026-06-03|Unfriendly Staff|Receptionist was rude during registration|Closed
+3|3|2026-06-05|Dirty Washroom|Washroom near Ward 3 was not cleaned properly|Open
+4|5|2026-06-08|Wrong Medication|Was given incorrect medication dosage|Closed
+5|6|2026-06-09|Billing Issue|Was charged twice for the same consultation|Open
+6|1|2026-06-05|Doctor|Bad doctor :(|Open

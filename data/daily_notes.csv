@@ -1,0 +1,7 @@
+id|patient_id|date|temp|bp|notes
+1|1|2026-06-10|36.8|120/80|Patient is stable. No complaints reported. Medication taken on time.
+2|2|2026-06-10|37.2|130/85|Patient reported mild headache in the morning. Paracetamol administered.
+3|3|2026-06-11|36.5|118/76|Patient resting well. Knee swelling slightly reduced after icing.
+4|5|2026-06-10|37.9|140/90|Blood pressure slightly elevated. Doctor notified. Patient advised to rest.
+5|6|2026-06-13|36.7|122/78|Patient stable. Skin rash showing improvement after topical cream.
+6|7|2026-06-11|37.1|125/82|Patient experiencing mild dizziness. Advised to stay hydrated.
